@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form> 
+    <H1> Form Pendaftaran</H1><hr> 
+    <PRE> 
+        NIM           : <input type="text" size="25" name="nim"> 
+
+        NAMA          : <input type="text" size="25" name="nama"> 
+
+        JENIS KELAMIN : <input type="radio" name="jkel" value="Pria">Pria <input 
+        type="radio" name="jkel" value="Wanita">Wanita 
+        
+        AGAMA         : <select name=agama>
+            <option value="Islam">Islam</option> 
+            <option value="Katoholik">Katholik</option> 
+            <option value="Kristen">Kristen</option> 
+            <option value="Hindu">Hindu</option> 
+            <option value="Budha">Budha</option> 
+    </select>
+
+        
+        STATUS        : <input type="radio" name="status" value="kawin">Kawin <input 
+                        type="radio" name="status" value="belumkawin">Belum Kawin 
+    
+        JURUSAN       :  <select name="jurusan" Size="1"> 
+            <option value ="Teknik Informatika"> Teknik Informatika </option> 
+            <option value ="Manajemen Informatika"> Manajemen Informatika 
+    </option> 
+            <option value ="Teknik Komputer"> Teknik Komputer </option> 
+            <option value ="Teknik Industri"> Teknik Industri </option> 
+        </select> 
+        
+        Hoby          : <input type="checkbox" name="hoby" value="Futsal">Futsal  <input 
+    type="checkbox" name="hoby" value="Renang">Renang  <input 
+    type="checkbox" name="hoby" value="Traveling">Traveling 
+
+        KETERANGAN    : 
+    <textarea name="ket" rows="3" cols="30"></textarea> 
+</PRE>
+<BR> 
+<input type="submit" value="kirim"> 
+<input type="reset" value="ulang"> 
+</form>
+
+ <h1 align="center">Form Registrasi</h1>
+
+    <form>
+        <table align="center" cellpadding="8" border="1" width="70%">
+            <tr>
+                <td>Nama</td>
+                <td><input type="text" size="25" name="Nama"></td>
+            </tr>
+
+            <tr>
+                <td>Tanggal Lahir</td>
+                <td><input type="date" name="Tanggal_Lahir"></td>
+            </tr>
+
+            <tr>
+                <td>Alamat</td>
+                <td><textarea name="Alamat" rows="3" cols="30"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Kota</td>
+                <td><input type="text" size="25" name="Kota"></td>
+            </tr>
+
+            <tr>
+                <td>Pekerjaan</td>
+                <td>
+                    <select name="Pekerjaan">
+                        <option value="Tani">Tani</option>
+                        <option value="Programmer">Programmer</option>
+                        <option value="Buruh">Buruh</option>
+                        <option value="Guru">Guru</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td>
+                    <input type="radio" name="Jenis_Kelamin" value="Pria"> Pria
+                    <input type="radio" name="Jenis_Kelamin" value="Wanita"> Wanita
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hobi</td>
+                <td>
+                    <input type="checkbox" name="Hobi" value="Reading"> Membaca
+                    <input type="checkbox" name="Hobi" value="Sport"> Olahraga
+                    <input type="checkbox" name="Hobi" value="Singing"> Menyanyi
+                    <input type="checkbox" name="Hobi" value="Traveling"> Traveling
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Kirim">
+                    <input type="reset" value="Batal">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

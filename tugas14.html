@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menghitung Luas Trapesium</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            padding: 20px;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #1e90ff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #0b6dd8;
+        }
+
+        #output {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e8f3ff;
+            border-left: 5px solid #1e90ff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Menghitung Luas Trapesium</h2>
+
+    <label>Garis Atas (cm)</label>
+    <input type="number" id="atas" placeholder="Masukkan garis atas">
+
+    <label>Garis Bawah (cm)</label>
+    <input type="number" id="bawah" placeholder="Masukkan garis bawah">
+
+    <label>Tinggi (cm)</label>
+    <input type="number" id="tinggi" placeholder="Masukkan tinggi">
+
+    <button onclick="hitungLuas()">Hitung Luas</button>
+
+    <div id="output"></div>
+</div>
+
+
+<script>
+    function hitungLuas() {
+        let atas = parseFloat(document.getElementById("atas").value);
+        let bawah = parseFloat(document.getElementById("bawah").value);
+        let tinggi = parseFloat(document.getElementById("tinggi").value);
+
+        if (isNaN(atas) || isNaN(bawah) || isNaN(tinggi)) {
+            alert("Semua nilai harus diisi!");
+            return;
+        }
+
+        let luas = 0.5 * (atas + bawah) * tinggi;
+
+        document.getElementById("output").innerHTML = `
+            <b>Menghitung Luas Trapesium</b><br><br>
+            Diketahui : <br>
+            Garis Atas : ${atas} Cm <br>
+            Garis Bawah : ${bawah} Cm <br>
+            Tinggi : ${tinggi} Cm <br><br>
+            Maka : <br>
+            Luas : 1/2 × (${atas} + ${bawah}) × ${tinggi} = <b>${luas} Cm²</b>
+        `;
+    }
+</script>
+
+</body>
+</html>

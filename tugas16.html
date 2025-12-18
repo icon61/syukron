@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Alert, Prompt, Confirm, Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f0f2f5;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background: #1e90ff;
+            color: white;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0b6dd8;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            background: #e8f3ff;
+            border-left: 5px solid #1e90ff;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Demo Alert, Prompt, Confirm, dan Form</h2>
+
+    <button onclick="mulaiProgram()">Mulai Program</button>
+
+    <h3>Form Input Data</h3>
+    <form onsubmit="return prosesForm()">
+        <label>Nama:</label>
+        <input type="text" id="namaForm" required>
+
+        <label>Umur:</label>
+        <input type="number" id="umurForm" required>
+
+        <button type="submit">Submit Form</button>
+    </form>
+
+    <div id="output"></div>
+</div>
+
+<script>
+    function mulaiProgram() {
+        // ALERT
+        alert("Selamat datang di program demo JavaScript!");
+
+        // PROMPT
+        let nama = prompt("Masukkan nama Anda:");
+
+        if (!nama) {
+            alert("Anda tidak memasukkan nama!");
+            return;
+        }
+
+        // CONFIRM
+        let konfirmasi = confirm("Apakah nama Anda benar: " + nama + " ?");
+
+        if (konfirmasi) {
+            alert("Terima kasih, " + nama + "!");
+        } else {
+            alert("Silakan ulangi dan masukkan nama yang benar.");
+        }
+    }
+
+    function prosesForm() {
+        let nama = document.getElementById("namaForm").value;
+        let umur = document.getElementById("umurForm").value;
+
+        document.getElementById("output").innerHTML = `
+            <b>Hasil Form:</b><br>
+            Nama: ${nama} <br>
+            Umur: ${umur} Tahun
+        `;
+
+        return false; // mencegah halaman reload
+    }
+</script>
+
+</body>
+</html>
